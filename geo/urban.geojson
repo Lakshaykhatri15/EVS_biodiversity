@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Basavanagudi / Jayanagar 4th Block",
+        "zone": "urban"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.58,
+              12.93003417630707
+            ],
+            [
+              77.59,
+              12.93003417630707
+            ],
+            [
+              77.59,
+              12.9405
+            ],
+            [
+              77.58,
+              12.9405
+            ],
+            [
+              77.58,
+              12.93003417630707
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
