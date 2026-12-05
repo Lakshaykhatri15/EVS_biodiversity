@@ -1,0 +1,23 @@
+Why Shannon H' Is Not Computed in This Study
+
+The Shannon diversity index (H') requires abundance data: counts of individual
+organisms per species. iNaturalist and GBIF records are presence observations,
+not standardised counts of individuals. Each record represents one observation
+event, which may correspond to one individual or many, depending on the
+observer's behaviour and the species' detectability.
+
+Computing Shannon H' on presence records treats each record as one individual,
+producing a number that conflates sampling effort with diversity. A zone with
+more observers would appear more "diverse" simply because more species were
+recorded once, even if the actual community structure is identical.
+
+For this reason, this study reports observed species richness (S), rarefied
+richness at equal effort, Jaccard similarity, and Chao1 as a rough lower bound.
+These metrics are valid for presence data. Shannon H' is omitted to avoid
+producing a misleading statistic.
+
+References:
+- Magurran, A.E. (2004). Measuring Biological Diversity. Blackwell Publishing.
+- Gotelli, N.J. & Colwell, R.K. (2001). Quantifying biodiversity: procedures
+  and pitfalls in the measurement and comparison of species richness.
+  Ecology Letters, 4(4), 379-391.
