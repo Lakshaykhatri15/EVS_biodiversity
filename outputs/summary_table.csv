@@ -1,0 +1,5 @@
+zone,taxon_group,records,observers,observed_S,chao1,rarefied_S_mean,rarefied_S_ci_low,rarefied_S_ci_high,rarefied_at_n,jaccard
+park,insecta,590,159,171,265.1,22.3,19.0,25.0,26.0,0.096
+park,plantae,341,129,171,300.0,30.3,27.0,33.0,34.0,0.058
+urban,insecta,26,11,23,89.7,23.0,23.0,23.0,26.0,0.096
+urban,plantae,34,7,31,161.7,31.0,31.0,31.0,34.0,0.058

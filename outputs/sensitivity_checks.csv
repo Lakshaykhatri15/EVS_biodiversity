@@ -1,0 +1,13 @@
+check,zone,taxon_group,main_value,variant_value,pct_change,flag,note
+RG_vs_RG+NI,park,plantae,171,281,64.3,True,
+RG_vs_RG+NI,urban,plantae,31,46,48.4,True,
+RG_vs_RG+NI,park,insecta,171,229,33.9,True,
+RG_vs_RG+NI,urban,insecta,23,25,8.7,False,
+CNC_removal,park,plantae,171,156,-8.8,False,
+CNC_removal,urban,plantae,31,28,-9.7,False,
+CNC_removal,park,insecta,171,159,-7.0,False,
+CNC_removal,urban,insecta,23,22,-4.3,False,
+top_observer_removed,park,plantae,171,140,-18.1,True,removed unknown_gbif (73 records)
+top_observer_removed,urban,plantae,31,11,-64.5,True,removed dhruthi2 (23 records)
+top_observer_removed,park,insecta,171,152,-11.1,True,removed paul_ant (86 records)
+top_observer_removed,urban,insecta,23,14,-39.1,True,removed dhruthi2 (11 records)
