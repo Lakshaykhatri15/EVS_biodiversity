@@ -13,11 +13,12 @@ venv/
 env/
 .venv/
 
-# Raw and clean data (not committed to git)
+# Raw data (not committed to git)
 data/raw/*
-data/clean/*
 !data/raw/.gitkeep
-!data/clean/.gitkeep
+
+# Taxonomy cache (regenerable via clean.py)
+data/clean/taxonomy_cache.json
 
 # OS
 .DS_Store

@@ -1,0 +1,11 @@
+step,step_name,rows_after
+1,Load and tag,4923
+2,Spatial filter,4835
+3,Accuracy filter (>250 m removed),3706
+4,Obscured coordinates removed,3697
+5,Date filter (2020-2025),3697
+6,Quality grade (Research Grade only),1043
+7,Deduplication,991
+8,Taxonomy standardisation,991
+9,Rank filter (is_species flag added),991
+10,Licence check,991
